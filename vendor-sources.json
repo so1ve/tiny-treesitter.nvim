@@ -5,6 +5,6 @@
   },
   "arborist": {
     "repository": "https://github.com/arborist-ts/arborist.nvim",
-    "revision": "6b546dbdc0c01c19dcf9a2af5f637eb4c8f88c81"
+    "revision": "6af144eaad0a3ec38e1a7129e161ce0774b13adc"
   }
 }
