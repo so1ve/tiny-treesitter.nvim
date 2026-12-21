@@ -2382,7 +2382,7 @@ return {
   ["moonbit"] = {
     install_info = {
       url = "https://github.com/moonbitlang/tree-sitter-moonbit",
-      revision = "dfd97c9a2556bea9b1a72b193f8c61fb447aba52",
+      revision = "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33",
     },
     requires = { "comment" },
   },
@@ -2390,14 +2390,14 @@ return {
     install_info = {
       url = "https://github.com/moonbitlang/tree-sitter-moonbit",
       location = "grammars/mbtp",
-      revision = "dfd97c9a2556bea9b1a72b193f8c61fb447aba52",
+      revision = "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33",
     },
   },
   ["moonbit_quotation"] = {
     install_info = {
       url = "https://github.com/moonbitlang/tree-sitter-moonbit",
       location = "grammars/quotation",
-      revision = "dfd97c9a2556bea9b1a72b193f8c61fb447aba52",
+      revision = "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33",
     },
   },
   ["muttrc"] = {
