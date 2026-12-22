@@ -143,8 +143,6 @@
   (delay)
   (one_sample_delay)
   "="
-  "=>"
-  "->"
 ] @operator
 
 (recursive
@@ -186,11 +184,12 @@
   "where"
   "environment"
   "waveform"
-  "case"
   "ffunction"
   "fconstant"
   "fvariable"
 ] @keyword
+
+"case" @keyword.conditional
 
 (xor) @keyword.operator
 
@@ -199,6 +198,8 @@
   ","
   ";"
   "."
+  "=>"
+  "->"
 ] @punctuation.delimiter
 
 [

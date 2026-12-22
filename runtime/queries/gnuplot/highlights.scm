@@ -390,6 +390,8 @@
 
 ; -----------------------------------------------------------------------
 ; Built-in variables (stats output, GPVAL_*, ARG*, vfill loop vars)
+; NOTE: The stats variables use #match? because Lua patterns cannot express their
+; alternatives and optional suffixes without one pattern per statistic.
 ((identifier) @variable.builtin
   (#match? @variable.builtin "^\\w+_(mean|stddev|skewness|kurtosis)(_err)?(_x|_y)?$"))
 
@@ -404,7 +406,19 @@
 
 ; GPVAL_* / MOUSE_* / FIT_* / ARG*
 ((identifier) @variable.builtin
-  (#match? @variable.builtin "^((GPVAL|MOUSE|FIT)_|ARG)\\w+$"))
+  (#lua-match? @variable.builtin "^GPVAL_[%w_]+$"))
+
+; GPVAL_* / MOUSE_* / FIT_* / ARG*
+((identifier) @variable.builtin
+  (#lua-match? @variable.builtin "^MOUSE_[%w_]+$"))
+
+; GPVAL_* / MOUSE_* / FIT_* / ARG*
+((identifier) @variable.builtin
+  (#lua-match? @variable.builtin "^FIT_[%w_]+$"))
+
+; GPVAL_* / MOUSE_* / FIT_* / ARG*
+((identifier) @variable.builtin
+  (#lua-match? @variable.builtin "^ARG[%w_]+$"))
 
 ; fixed-name built-ins — plain string comparison, never reaches a regex engine
 ((identifier) @variable.builtin
@@ -429,6 +443,11 @@
 (escape_sequence) @string.escape
 
 (format_specifier) @string.special
+
+[
+  (shell_command)
+  (command_substitution)
+] @string.special
 
 ; watchpoint target (`watch y=50`): the axis/expression name being watched
 (plot_element

@@ -15,6 +15,8 @@
   ","
   ":"
   "::"
+  "=>"
+  "."
 ] @punctuation.delimiter
 
 ; Constant
@@ -75,11 +77,15 @@
   "alias"
   "asm"
   "attrdef"
-  "catch"
+  "attrmacro"
   "defer"
-  "try"
   "var"
 ] @keyword
+
+[
+  "catch"
+  "try"
+] @keyword.exception
 
 [
   "$assert"
@@ -96,6 +102,8 @@
   "$eval"
   "$error"
   "$exec"
+  "$expand"
+  "$feat"
   "$feature"
   "$for"
   "$foreach"
@@ -117,20 +125,26 @@
 
 "return" @keyword.return
 
-[
-  "import"
-  "module"
-] @keyword.import
+"import" @keyword.import
 
 [
   "bitstruct"
+  "cenum"
+  "constdef"
+  "constset"
+  "distinct"
   "enum"
+  "excuse"
   "faultdef"
+  "faultset"
   "interface"
   "struct"
   "typedef"
   "union"
+  "module"
 ] @keyword.type
+
+"lengthof" @keyword.operator
 
 [
   "case"
@@ -159,6 +173,9 @@
   "tlocal"
 ] @keyword.modifier
 
+(const_declaration
+  "const" @keyword)
+
 ; Operator (from `c3c --list-operators`)
 [
   "&"
@@ -169,7 +186,6 @@
   "="
   ">"
   "/"
-  "."
   "<"
   "-"
   "%"
@@ -186,7 +202,6 @@
   "?:"
   "=="
   ">="
-  "=>"
   "<="
   "-="
   "--"

@@ -154,6 +154,7 @@
 [
   "include"
   "open"
+  "export"
 ] @keyword.import
 
 [
@@ -162,7 +163,10 @@
   "rec"
 ] @keyword.modifier
 
-"type" @keyword.type
+[
+  "type"
+  "module"
+] @keyword.type
 
 [
   "and"
@@ -171,15 +175,14 @@
 ] @keyword.operator
 
 [
-  "export"
   "external"
   "let"
-  "module"
-  "assert"
   "await"
   "lazy"
   "constraint"
 ] @keyword
+
+"assert" @keyword.debug
 
 "await" @keyword.coroutine
 
@@ -219,6 +222,7 @@
   ","
   "|"
   ":"
+  "=>"
 ] @punctuation.delimiter
 
 [
@@ -246,7 +250,6 @@
   "|>"
   ":>"
   "+="
-  "=>"
   (uncurry)
 ] @operator
 
@@ -278,7 +281,7 @@
 
 (template_substitution
   "${" @punctuation.special
-  "}" @punctuation.special) @none
+  "}" @punctuation.special)
 
 (polyvar_type
   [

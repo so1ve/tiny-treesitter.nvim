@@ -12,7 +12,10 @@
 (literal_boolean) @boolean
 
 ; Keywords
-"type" @keyword.type
+[
+  "type"
+  "namespace"
+] @keyword.type
 
 [
   "forall"
@@ -22,8 +25,6 @@
   "ability"
   "where"
   "handle"
-  "namespace"
-  "use"
 ] @keyword
 
 [
@@ -39,7 +40,6 @@
 [
   (operator)
   "|"
-  "->"
   (or)
   "="
 ] @operator
@@ -57,7 +57,10 @@
 
 (pattern) @variable
 
-(use_clause) @keyword.import
+[
+  (use_clause)
+  "use"
+] @keyword.import
 
 ; Types
 (record_field
@@ -111,7 +114,10 @@
   param: (regular_identifier) @variable.parameter)
 
 ; Punctuation
-":" @punctuation.delimiter
+[
+  ":"
+  "->"
+] @punctuation.delimiter
 
 [
   "("

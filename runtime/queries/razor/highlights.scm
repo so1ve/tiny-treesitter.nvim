@@ -42,8 +42,6 @@
 (local_function_statement
   type: (identifier) @type)
 
-(interpolation) @none
-
 (member_access_expression
   name: (identifier) @variable.member)
 
@@ -375,7 +373,6 @@
   "if"
   "else"
   "switch"
-  "break"
   "case"
   "when"
 ] @keyword.conditional
@@ -385,8 +382,8 @@
   "for"
   "do"
   "continue"
-  "goto"
   "foreach"
+  "break"
 ] @keyword.repeat
 
 [
@@ -434,7 +431,6 @@
   "<<="
   ">>="
   ">>>="
-  "=>"
   "??"
   "??="
   ".."
@@ -448,6 +444,7 @@
   ","
   ":"
   "::"
+  "=>"
 ] @punctuation.delimiter
 
 (conditional_expression
@@ -484,6 +481,13 @@
   "as"
 ] @keyword.import
 
+[
+  (using_statement
+    "using" @keyword)
+  (local_declaration_statement
+    "using" @keyword)
+]
+
 (alias_qualified_name
   (identifier
     "global") @keyword.import)
@@ -513,7 +517,6 @@
   "default"
   "implicit"
   "explicit"
-  "override"
   "get"
   "set"
   "init"
@@ -526,7 +529,11 @@
   "alias"
   "file"
   "unsafe"
+  "goto"
 ] @keyword
+
+(switch_section
+  "default" @keyword.conditional)
 
 (attribute_target_specifier
   .
@@ -567,6 +574,7 @@
   "sealed"
   "virtual"
   "global"
+  "override"
 ] @keyword.modifier
 
 (scoped_type
