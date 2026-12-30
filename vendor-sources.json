@@ -1,7 +1,7 @@
 {
   "nvim-treesitter": {
     "repository": "https://github.com/nvim-treesitter/nvim-treesitter",
-    "revision": "33948e31a38c921755a24f0b9edfdce29d257482"
+    "revision": "799ee3486d9d11f809252d3674a621964c91d9c1"
   },
   "arborist": {
     "repository": "https://github.com/arborist-ts/arborist.nvim",
